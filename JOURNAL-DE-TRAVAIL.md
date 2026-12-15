@@ -5,7 +5,7 @@
 > Supprimer les lignes d'exemple (marquées *Exemple*) avant le rendu.
 
 ---
-
+composer require flightphp/core
 ## 1. Identification
 
 | Champ | Valeur |
@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Ranto| ia| en cours| etape 0 |
 | 1 | Table `categorie`, menu issu de la base | | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
@@ -49,10 +49,13 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
-|---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
+| Début | Fin | Durée | Travail réalisé |
+|---|---|---:|---|
+| 14h10 | 14h15 | 5 min | Installation de FlightPHP avec Composer |
+| 14h15 | 14h20 | 5 min | Création de la structure des dossiers |
+| 14h20 | 14h25 | 5 min | Configuration du point d’entrée `public/index.php` |
+| 14h25 | 14h35 | 10 min | Découpage du template en layout, header, footer et page d’accueil |
+| 14h35 | 14h40 | 5 min | Intégration des ressources et vérification de l’affichage |
 | | | | | | | | | |
 | | | | | | | | | |
 
