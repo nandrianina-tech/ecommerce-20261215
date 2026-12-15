@@ -10,20 +10,19 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe | 19 |
+| Date du TD | 2026-12-15|
+| Dépôt Git (URL) | https://github.com/nandrianina-tech/ecommerce-20261215 |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/nandrianina-tech/ecommerce-20261215.git|
 
 ### Membres du groupe
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 |RAPARIMANANA | Herilanja Marino| 4916| marinoherilanja0@gmail.com|herilanjamarino-sc marinoherilanja0@gmail.com
- |
-| 2 | | | | | |
+| 1 |RAPARIMANANA | Herilanja Marino| 4916| marinoherilanja0@gmail.com|herilanjamarino-sc marinoherilanja0@gmail.com|
+| 2 | HERIMANATSOA|Nandrianina Ranto | 4893 | nandrianinahnr@gmail.com| nandrianina-tech nandrianinahnr@gmail.com|
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
